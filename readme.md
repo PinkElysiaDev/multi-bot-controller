@@ -337,4 +337,4 @@ Koishi 的事件触发顺序：
 
 ## License
 
-MIT
+[MIT + NO CLAUDE（MITNC-1.0）](./LICENSE)：对所有人授予 MIT 式许可，但不授予 Anthropic, PBC。
